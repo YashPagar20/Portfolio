@@ -1,0 +1,75 @@
+body{
+font-family: Arial;
+margin:0;
+background:#0f172a;
+color:white;
+}
+
+header{
+text-align:center;
+padding:20px;
+background:#020617;
+}
+
+nav a{
+margin:10px;
+color:white;
+text-decoration:none;
+font-weight:bold;
+}
+
+.hero{
+text-align:center;
+padding:80px;
+}
+
+button{
+padding:12px 25px;
+background:#38bdf8;
+border:none;
+border-radius:6px;
+font-size:16px;
+cursor:pointer;
+}
+
+section{
+padding:60px;
+text-align:center;
+}
+
+.skills-container{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:15px;
+}
+
+.skill{
+background:#1e293b;
+padding:12px 20px;
+border-radius:8px;
+}
+
+.project-card{
+background:#1e293b;
+padding:20px;
+margin:20px auto;
+width:60%;
+border-radius:10px;
+}
+
+.btn{
+display:inline-block;
+margin:10px;
+padding:10px 20px;
+background:#38bdf8;
+border-radius:6px;
+text-decoration:none;
+color:black;
+}
+
+footer{
+text-align:center;
+padding:20px;
+background:#020617;
+}
